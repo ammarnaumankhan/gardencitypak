@@ -1,0 +1,1 @@
+Local preview:\n1) Open a terminal in this folder\n2) Run:  python -m http.server 8000\n3) Open: http://localhost:8000/\n
